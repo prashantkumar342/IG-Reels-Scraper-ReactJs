@@ -1,3 +1,4 @@
+.vscode/*
 # Logs
 logs
 *.log
@@ -21,4 +22,3 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
-config.bat
